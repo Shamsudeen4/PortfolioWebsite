@@ -28,7 +28,7 @@ function Footer() {
                     <p>&copy; Yusuf Shamsudeen {new Date().getFullYear()}</p>
                     <div className='link'>
                         <a href="https://github.com/Shamsudeen4" aria-label="GitHub"><FaGithub size={30} /></a>
-                        <a href="https://www.linkedin.com/in/yusuf-shamsudeen-b89770273" aria-label="LinkedIn"><FaLinkedin size={30} /></a>
+                        <a href="https://www.linkedin.com/in/yusuf-shamsudeen/" aria-label="LinkedIn"><FaLinkedin size={30} /></a>
 
                         
                     </div>

@@ -66,7 +66,7 @@ const Skills = () => {
                     <h3>Education</h3>
                     <div className='course'>
                         <h4>BSc in Computer Science, First Class Honours</h4>
-                        <p>Kwara State University, 2024</p>
+                        <p>Kwara State University, 2024. CGPA 3.80/4.00</p>
                     </div>
                     <h3>Certifications</h3>
                     {certificates.map(({ name, by, date, link }) => (
