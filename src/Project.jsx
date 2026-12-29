@@ -1,6 +1,7 @@
 import React from 'react'
 import { FaEye, FaGithub } from "react-icons/fa6";
 import './Project.css'
+import passwordChecker from './Images/passwordchecker.webp'
 import elan from './Images/elanfits.webp'
 import tosh from './Images/toshy.webp'
 import web3kwara from './Images/webkwaraa.webp'
@@ -8,6 +9,15 @@ import web3kwara from './Images/webkwaraa.webp'
 // Add a project here and it appears on the page. Use `image` for a screenshot,
 // or `results` for a project that has figures to show instead.
 const projects = [
+  {
+    title: 'Password Checker',
+    text: 'Rates how strong a password is and checks it against known data breaches, without the password ever leaving the browser',
+    tags: ['JavaScript', 'HTML', 'CSS', 'Security'],
+    live: 'https://password-strength-checker-live.vercel.app',
+    code: 'https://github.com/Shamsudeen4/password-strength-checker',
+    image: passwordChecker,
+    imagePosition: 'center top',
+  },
   {
     title: 'Network Intrusion Detection',
     text: 'Research with Dominic Chukwunonso Okeke: does stacking TabNet with XGBoost catch more attacks? We found no evidence that it does.',
@@ -50,7 +60,7 @@ function Project() {
   return (
     <section id='Projectss'>
       <h1 className='hed'>My Projects</h1>
-      {projects.map(({ title, text, tags, live, code, image, results }, i) => (
+      {projects.map(({ title, text, tags, live, code, image, imagePosition, results }, i) => (
         <article className='prj' key={title}>
           <div className='prj-info'>
             <div className='prj-body'>
@@ -75,7 +85,7 @@ function Project() {
             </div>
           </div>
           {image ? (
-            <img className='prj-img' src={image} alt={`${title} home page`} loading='lazy' />
+            <img className='prj-img' src={image} alt={`${title} home page`} loading='lazy' style={{ objectPosition: imagePosition }} />
           ) : (
             <div className='prj-results'>
               <dl>
