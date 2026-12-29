@@ -32,7 +32,7 @@ function About() {
         <div className="abt">
           <h2>About Shamsudeen</h2>
           <p>
-            I’m a front-end developer and First Class Computer Science graduate based in Lagos, Nigeria. From 2022 to 2024 I worked at ToshConsult, where I led front-end work on more than five projects and built the company’s official website. <br /><br />
+            I’m a front-end developer and First Class Computer Science graduate based in Lagos, Nigeria. From 2023 to 2024 I was front-end team lead on an internship at ToshConsult, where I led work on more than five projects, including the company’s official website. <br /><br />
             I’ve also completed a 13-week cybersecurity programme with ALX and co-authored research on detecting network attacks. I want to build web applications that are both easy to use and secure.
           </p>
         </div>
