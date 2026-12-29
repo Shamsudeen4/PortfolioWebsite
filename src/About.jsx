@@ -32,8 +32,8 @@ function About() {
         <div className="abt">
           <h2>About Shamsudeen</h2>
           <p>
-            I’m a creative and detail-oriented individual who enjoys bringing ideas to life through design and problem-solving. I’m passionate about building meaningful experiences, learning new things, and constantly improving both personally and professionally. <br /><br />
-            I value simplicity, clarity, and purpose in everything I do. I’m always excited to take on new challenges, collaborate with others, and grow along the way.
+            I’m a front-end developer and Computer Science graduate based in Lagos, Nigeria. From 2022 to 2024 I worked at ToshConsult, where I led front-end work on more than five projects and built the company’s official website. <br /><br />
+            I’m now moving into cybersecurity. My first research project tests whether combining machine learning models makes network intrusion detection any better.
           </p>
         </div>
       </main>

@@ -31,7 +31,7 @@ function Home() {
                 </div>
                 <div  className={`linkss ${showlink ? "open" : ""}`}>
                     
-                <ul>
+                <ul onClick={() => setShowlink(false)}>
                     <li><a href="#homee">Home</a></li>
                     <li><a href="#Aboutss">About</a></li>
                     <li><a href="#skills">Skills</a></li>
@@ -64,7 +64,7 @@ function Home() {
             </div>
         </main>
         <footer>
-<a href="#Projectss" class="scroll-down-button bounce"> </a>
+<a href="#Projectss" className="scroll-down-button bounce" aria-label="See my projects"> </a>
 
         </footer>
     </section>

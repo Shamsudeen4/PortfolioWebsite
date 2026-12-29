@@ -185,6 +185,15 @@
   .linkss{
     display: none;
   }
+  @media screen and (min-width: 751px) and (max-width: 1100px){
+    footer{
+      display: none;
+    }
+    .main-header, .main-header span{
+      font-size: 11vw;
+      line-height: 1;
+    }
+  }
   @media screen and (max-width: 750px){
     .nav-links{
       display: none;
@@ -259,7 +268,7 @@
       gap: 110px;
      
     }
-    .name{
+    .name, footer{
       display: none;
     }
     
@@ -274,6 +283,7 @@
       right: 0;
       height: 100%;
       opacity: 0;
+      visibility: hidden;
       padding: 1rem;
       gap: 1rem;
       transition-property: all,8s,ease-linear;
@@ -296,6 +306,7 @@
     }
     .linkss.open{
       opacity: 1;
+      visibility: visible;
       transition-property: all,8s,ease-linear;
     transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
     transition-duration: 150ms;

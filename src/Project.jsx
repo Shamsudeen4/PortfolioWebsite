@@ -1,144 +1,109 @@
 import React from 'react'
-// import tosh from "./Images/tosh.png"
-import { FaEye } from "react-icons/fa6";
+import { FaEye, FaGithub } from "react-icons/fa6";
 import './Project.css'
-import './Hello.css'
-function Project() {
+import elan from './Images/elanfits.webp'
+import tosh from './Images/toshy.webp'
+import web3kwara from './Images/webkwaraa.webp'
+import foodie from './Images/foodiee.webp'
+import bookmark from './Images/bookmarkk.webp'
 
+// Add a project here and it appears on the page. Use `image` for a screenshot,
+// or `results` for a project that has figures to show instead.
+const projects = [
+  {
+    title: 'Network Intrusion Detection',
+    text: 'Research with Dominic Chukwunonso Okeke: does stacking TabNet with XGBoost catch more attacks? We found no evidence that it does.',
+    tags: ['Python', 'XGBoost', 'TabNet', 'PyTorch'],
+    code: 'https://github.com/Shamsudeen4/stacked-tabnet-xgboost-nids',
+    results: {
+      caption: 'Binary accuracy on CIC-IDS2017, mean of six runs',
+      rows: [
+        ['XGBoost', '99.79%'],
+        ['Stacked model', '99.73%'],
+        ['TabNet', '97.24%'],
+      ],
+    },
+  },
+  {
+    title: 'Elan Fits',
+    text: 'Online store for handcrafted leather footwear, with a cart and checkout on WhatsApp',
+    tags: ['Next.js', 'React', 'TailwindCSS'],
+    live: 'https://elan-fits.vercel.app',
+    code: 'https://github.com/Shamsudeen4/elan-fits',
+    image: elan,
+  },
+  {
+    title: 'ToshConsult Website',
+    text: 'Access the Dream Courses of your Career',
+    tags: ['React', 'TailwindCSS', 'Responsive'],
+    live: 'https://tosh-website.vercel.app/',
+    image: tosh,
+  },
+  {
+    title: 'Web3kwara Website',
+    text: 'Empowering a Digital Future',
+    tags: ['React', 'TailwindCSS', 'Responsive'],
+    live: 'https://web3-kwara-x.vercel.app/',
+    image: web3kwara,
+  },
+  {
+    title: 'Foodie Website',
+    text: 'Landing page for a food delivery service',
+    tags: ['HTML', 'CSS', 'Responsive'],
+    live: 'https://foodie-ashen.vercel.app/',
+    image: foodie,
+  },
+  {
+    title: 'Bookmark Website',
+    text: 'A clean and simple interface to organize your favourite websites',
+    tags: ['HTML', 'CSS', 'Javascript', 'Responsive'],
+    live: 'https://bookmark-zeta-six.vercel.app/',
+    image: bookmark,
+  },
+]
+
+function Project() {
   return (
     <section id='Projectss'>
-          <h1 className='hed'>My Projects</h1>
-          <div className='prjs'>
-            <div className='p1'>
-                <div className='tosh'>
-                  <div className='toshh'>
-                    <div className='ghg'>
-                      <h1 className='no1'>01</h1>
-                      <h2>ToshConsult Website</h2>
-                      <h5>Access the Dream Courses of your Career</h5>
-                    </div>
-                    <div className='tags'>
-                      <span className='tagg'>React</span>
-                      <span className='tagg'>TailwindCSS</span>
-                      <span className='tagg'>Responsive</span>
-                    </div>
-
-                  </div>
-                </div>
-                <div className='access'>
-              
-                  <div className='text'>
-                    <a href="https://tosh-website.vercel.app/"
-                    target='_blank'>
-                      <FaEye />
-                      <span>View Project</span>
-                    </a>
-                  </div>
-                  
-                </div>
-                
+      <h1 className='hed'>My Projects</h1>
+      {projects.map(({ title, text, tags, live, code, image, results }, i) => (
+        <article className='prj' key={title}>
+          <div className='prj-info'>
+            <div className='prj-body'>
+              <p className='prj-no'>{String(i + 1).padStart(2, '0')}</p>
+              <h2>{title}</h2>
+              <p className='prj-text'>{text}</p>
+              <div className='tags'>
+                {tags.map((tag) => <span className='tagg' key={tag}>{tag}</span>)}
+              </div>
+              <div className='prj-links'>
+                {live && (
+                  <a href={live} target='_blank' rel='noreferrer' aria-label={`View ${title}`}>
+                    <FaEye /> View Project
+                  </a>
+                )}
+                {code && (
+                  <a href={code} target='_blank' rel='noreferrer' aria-label={`${title} code on GitHub`}>
+                    <FaGithub /> View Code
+                  </a>
+                )}
+              </div>
             </div>
-      
           </div>
-          <div className='prjs'>
-            <div className='p2'>
-                <div className='tosh'>
-                  <div className='toshh'>
-                    <div className='gh'>
-                      <h1 className='no1'>02</h1>
-                      <h2>Web3kwara Website</h2>
-                      <p>Empowering a Digital Future</p>
-                    </div>
-                    <div className='tags'>
-                      <span className='tagg'>React</span>
-                      <span className='tagg'>TailwindCSS</span>
-                      <span className='tagg'>Responsive</span>
-                    </div>
-
-                  </div>
-                </div>
-                <div className='accesss'>
-              
-                  <div className='text'>
-                    <a href="https://web3-kwara-x.vercel.app/"
-                      target='_blank'>
-                      <FaEye />
-                      <span>View Project</span>
-                    </a>
-                  </div>
-                  
-                </div>
-                
+          {image ? (
+            <img className='prj-img' src={image} alt={`${title} home page`} loading='lazy' />
+          ) : (
+            <div className='prj-results'>
+              <dl>
+                {results.rows.map(([name, value]) => (
+                  <div key={name}><dt>{name}</dt><dd>{value}</dd></div>
+                ))}
+              </dl>
+              <p>{results.caption}</p>
             </div>
-      
-          </div>
-          <div className='prjs'>
-            <div className='p3'>
-                <div className='tosh'>
-                  <div className='toshh'>
-                    <div className='gh'>
-                      <h1 className='no1'>03</h1>
-                      <h2>Foodie Website</h2>
-                      <p>Empowering a Digital Future</p>
-                    </div>
-                    <div className='tags'>
-                      <span className='tagg'>HTML</span>
-                      <span className='tagg'>CSS</span>
-                      <span className='tagg'>Responsive</span>
-                    </div>
-
-                  </div>
-                </div>
-                <div className='acces'>
-              
-                  <div className='text'>
-                    <a href="https://foodie-ashen.vercel.app/"
-                      target='_blank'>
-                      <FaEye />
-                      <span>View Project</span>
-                    </a>
-                  </div>
-                  
-                </div>
-                
-            </div>
-      
-          </div>
-          <div className='prjs'>
-            <div className='p4'>
-                <div className='tosh'>
-                  <div className='toshh'>
-                    <div className='gh'>
-                      <h1 className='no1'>04</h1>
-                      <h2>Bookmark Website</h2>
-                      <p>A clean and simple interface to organize your favourite websites</p>
-                    </div>
-                    <div className='tags'>
-                      <span className='tagg'>HTML</span>
-                      <span className='tagg'>CSS</span>
-                      <span className='tagg'>Javascript</span>
-                      <span className='tagg'>Responsive</span>
-                    </div>
-
-                  </div>
-                </div>
-                <div className='acce'>
-              
-                  <div className='text'>
-                    <a href="https://bookmark-zeta-six.vercel.app/"
-                    target='_blank'>
-                      <FaEye />
-                      <span>View Project</span>
-                    </a>
-                  </div>
-                  
-                </div>
-                
-            </div>
-      
-          </div>
-        
-        
+          )}
+        </article>
+      ))}
     </section>
   )
 }

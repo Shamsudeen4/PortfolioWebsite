@@ -1,29 +1,26 @@
-.skill-bar-container {
-    margin-bottom: 20px;
-    width: 100%;
-  }
-  
-  .skill-bar-header {
+.tech{
     display: flex;
-    justify-content: space-between;
-    margin-bottom: 5px;
-    font-weight: 500;
-    color: #333;
+    flex-direction: column;
+    gap: 24px;
   }
-  
-  .bar-background {
-    height: 12px;
-    background-color: #e0e0e0;
-    border-radius: 6px;
-    overflow: hidden;
+  .tech h4{
+    font-size: 18px;
+    margin-bottom: 10px;
   }
-  
-  .bar-fill {
-    height: 100%;
-    background: linear-gradient(to right, #000000, #707070);
-    width: 0;
-    border-radius: 6px;
-    transition: width 1s ease-in-out;
+  .skill-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+  }
+  .skill-list li{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border: 1px solid black;
+    border-radius: 12px;
+    font-size: 18px;
   }
   .skillss{
     display: flex;

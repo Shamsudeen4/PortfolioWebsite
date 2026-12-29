@@ -13,8 +13,8 @@ function Footer() {
             <div className='say'>
                 <div className='hell'>
                     <h3>SAY HELLO</h3>
-                    <a href="https://wa.me/2347041264776">wa.me/mrshamsudeen</a>
-                    <a href="t.me/shamsudeeen">t.me/mrshamsudeen</a>
+                    <a href="https://wa.me/2347041264776">WhatsApp</a>
+                    <a href="https://t.me/shamsudeeen">Telegram</a>
                 </div>
                 <div className='my'>
                     <a href='#skills'>My Skills</a>
@@ -25,10 +25,10 @@ function Footer() {
             <div>
                 <hr />
                 <div className='yus'>
-                    <p>&copy; Yusuf Shamsudeen 2025</p>
+                    <p>&copy; Yusuf Shamsudeen {new Date().getFullYear()}</p>
                     <div className='link'>
-                        <a href="https://github.com/Shamsudeen4"><FaGithub size={30} /></a>
-                        <a href="www.linkedin.com/in/yusuf-shamsudeen-b89770273"><FaLinkedin size={30} /></a>
+                        <a href="https://github.com/Shamsudeen4" aria-label="GitHub"><FaGithub size={30} /></a>
+                        <a href="https://www.linkedin.com/in/yusuf-shamsudeen-b89770273" aria-label="LinkedIn"><FaLinkedin size={30} /></a>
 
                         
                     </div>

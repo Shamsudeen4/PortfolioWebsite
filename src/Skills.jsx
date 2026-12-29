@@ -1,16 +1,33 @@
 import React from 'react';
-import SkillBar from './SkillsBar';
-import './SkillBar.css'
-import { FaGraduationCap } from "react-icons/fa6";
-import { FaRegCircleCheck } from "react-icons/fa6";
-const skills = [
-  { skill: 'HTML', percentage: 90 },
-  { skill: 'CSS', percentage: 85 },
-  { skill: 'JavaScript', percentage: 80 },
-  { skill: 'React', percentage: 75 },
-  { skill: 'Next.js', percentage: 65 },
-  { skill: 'Tailwindcss', percentage: 85 },
+import './Skills.css'
+import { FaGraduationCap, FaRegCircleCheck } from "react-icons/fa6";
+import { FaHtml5, FaCss3Alt, FaJs, FaReact, FaPython, FaGitAlt } from 'react-icons/fa';
+import { SiTailwindcss, SiNextdotjs, SiPytorch, SiScikitlearn } from 'react-icons/si';
+
+const groups = [
+  {
+    name: 'Front end',
+    skills: [
+      ['HTML', FaHtml5],
+      ['CSS', FaCss3Alt],
+      ['JavaScript', FaJs],
+      ['React', FaReact],
+      ['Next.js', SiNextdotjs],
+      ['Tailwind CSS', SiTailwindcss],
+    ],
+  },
+  {
+    name: 'Machine learning',
+    skills: [
+      ['Python', FaPython],
+      ['PyTorch', SiPytorch],
+      ['scikit-learn', SiScikitlearn],
+    ],
+  },
+  { name: 'Tools', skills: [['Git and GitHub', FaGitAlt]] },
 ];
+
+const softSkills = ['Communication', 'Problem-solving', 'Team collaboration', 'Adaptability', 'Time management'];
 
 const Skills = () => {
   return (
@@ -21,19 +38,21 @@ const Skills = () => {
             <div className='technical'>
                 <h3>Technical Skills</h3>
                 <div className='tech'>
-                    {skills.map((item, i) => (<SkillBar key={i} skill={item.skill} percentage={item.percentage} />))}
-                </div>            
+                  {groups.map(({ name, skills }) => (
+                    <div key={name}>
+                      <h4>{name}</h4>
+                      <ul className='skill-list'>
+                        {skills.map(([skill, Icon]) => <li key={skill}><Icon aria-hidden='true' /> {skill}</li>)}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
             </div>
             <div className='sof'>
                 <div className='soft'>
                 <h3>Soft Skills</h3>
                 <div className='sosk'>
-                   <div className='tag'><FaRegCircleCheck /><p> Communication</p></div> 
-                    <div className='tag'><FaRegCircleCheck /><p>Problem-solving</p></div>
-                    <div className='tag'><FaRegCircleCheck /><p>Team collaboration</p></div>
-                    <div className='tag'><FaRegCircleCheck /><p>Adaptability</p></div>
-                    
-                    <div className='tag'><FaRegCircleCheck /><p>Time management</p></div>
+                    {softSkills.map((skill) => <div className='tag' key={skill}><FaRegCircleCheck /><p>{skill}</p></div>)}
                 </div>
                 </div>
                 <div className='sofg'>

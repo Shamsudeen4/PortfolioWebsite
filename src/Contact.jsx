@@ -6,7 +6,7 @@ function Contact() {
 
 
   return (
-    <section id='contactt' class="contact-section">
+    <section id='contactt' className="contact-section">
       <div className='send'>
         <h2>Send me a message!</h2>
         <p>Got a question or proposal, or just want to say Hello? Go ahead.</p>
@@ -14,7 +14,7 @@ function Contact() {
       <form
         action="https://formspree.io/f/mrbpjvkz"
         method="POST"
-        class="contact-form"
+        className="contact-form"
       >
         <div className='formt'>
           <div className='forms'>
@@ -27,7 +27,7 @@ function Contact() {
         <button type="submit" className='slide-btn'>Send Message <HiArrowLongRight size={30} /></button>
       </form>
     
-      <div class="resume-link">
+      <div className="resume-link">
         <h3>Need my resume?</h3>
         <a href="/yusuf_shamsudeen_resume.pdf" target="_blank">View Resume</a>
       </div>
