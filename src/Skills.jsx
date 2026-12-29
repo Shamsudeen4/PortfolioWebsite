@@ -17,7 +17,7 @@ const groups = [
     ],
   },
   {
-    name: 'Machine learning',
+    name: 'Security research',
     skills: [
       ['Python', FaPython],
       ['PyTorch', SiPytorch],
@@ -33,9 +33,6 @@ const softSkills = ['Communication', 'Problem-solving', 'Team collaboration', 'A
 const certificates = [
   { name: 'Cybersecurity, 13-week programme', by: 'ALX', date: 'April 2026', link: 'https://savanna.alxafrica.com/certificates/65f2MXNTrJ' },
   { name: 'Foundations of Cybersecurity', by: 'Google on Coursera', date: 'November 2025', link: 'https://coursera.org/verify/QQC3V5YJLXW1' },
-  { name: 'AI Fluency: Framework and Foundations', by: 'Claude Academy', date: 'November 2026', link: 'https://academy.claude.com/verify/be2405740e8e455d9aeace2cabb29844' },
-  { name: 'Introduction to Agents', by: 'Mercor', date: 'September 2026', link: 'https://work.mercor.com/learn/verify/MRC-2026-S9VBZGL4' },
-  { name: 'Professional Foundations', by: 'ALX', date: 'December 2025', link: 'https://savanna.alxafrica.com/certificates/MpCc2T95x7' },
   { name: 'Frontend Development', by: 'ToshConsult Inc.', date: '2023' },
 ];
 

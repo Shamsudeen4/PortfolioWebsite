@@ -11,7 +11,7 @@ function All() {
     <div>
       <Helmet>  
         <title>Yusuf Shamsudeen</title>  
-        <meta name="description" content="Yusuf Shamsudeen is a front-end developer in Lagos, Nigeria, working with React and Next.js and moving into cybersecurity." />  
+        <meta name="description" content="Yusuf Shamsudeen is a front-end developer in Lagos, Nigeria, working with React and Next.js, with training in cybersecurity." />  
         <meta name="theme-color" content="#E6E6FA" />  
       </Helmet>  
         <Home/>

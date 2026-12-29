@@ -4,8 +4,6 @@ import './Project.css'
 import elan from './Images/elanfits.webp'
 import tosh from './Images/toshy.webp'
 import web3kwara from './Images/webkwaraa.webp'
-import foodie from './Images/foodiee.webp'
-import bookmark from './Images/bookmarkk.webp'
 
 // Add a project here and it appears on the page. Use `image` for a screenshot,
 // or `results` for a project that has figures to show instead.
@@ -45,20 +43,6 @@ const projects = [
     tags: ['React', 'TailwindCSS', 'Responsive'],
     live: 'https://web3-kwara-x.vercel.app/',
     image: web3kwara,
-  },
-  {
-    title: 'Foodie Website',
-    text: 'Landing page for a food delivery service',
-    tags: ['HTML', 'CSS', 'Responsive'],
-    live: 'https://foodie-ashen.vercel.app/',
-    image: foodie,
-  },
-  {
-    title: 'Bookmark Website',
-    text: 'A clean and simple interface to organize your favourite websites',
-    tags: ['HTML', 'CSS', 'Javascript', 'Responsive'],
-    live: 'https://bookmark-zeta-six.vercel.app/',
-    image: bookmark,
   },
 ]
 

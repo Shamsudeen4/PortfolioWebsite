@@ -49,7 +49,7 @@ function Home() {
             <div className='textimg'>
                 <div className='first'>
                     <h1 className='main-header'>Hello, <span className='world'> World.</span></h1>
-                    <p> <span role="img" aria-label="wave">👋</span>My name is Shamsudeen, I'm a Frontend Developer and it is lovely to meet you. Check out my work below</p>
+                    <p> <span role="img" aria-label="wave">👋</span>My name is Shamsudeen, I'm a Frontend Developer with cybersecurity training and it is lovely to meet you. Check out my work below</p>
                 </div>
                 <div className='myimg'>
                 <img 
